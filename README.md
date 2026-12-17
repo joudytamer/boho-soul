@@ -1,12 +1,21 @@
 # Boho Soul 🌿
 
-A bohemian-style WordPress theme with a warm, earthy design, built for showcasing handmade shawls and boho fashion.
+A bohemian-style WordPress theme with a warm, earthy look, built for showcasing boho home decor and accessories.
+
+## Collections
+
+- Shawls
+- Home decor
+- Accessories
+- Bags
+- Plant hangers
+- Boho backgrounds
 
 ## Features
 
 - Custom homepage (`front-page.php`)
 - Reusable header and footer
-- Shawls gallery with product images
+- Image galleries for each collection
 - Responsive layout
 - Custom styling (`style.css`) and interactions (`script.js`)
 
@@ -14,7 +23,7 @@ A bohemian-style WordPress theme with a warm, earthy design, built for showcasin
 
 ```
 boho1/
-├── assets/images/shawls/
+├── assets/images/
 ├── header.php
 ├── footer.php
 ├── front-page.php
@@ -29,7 +38,7 @@ boho1/
 
 1. Download this repository as a ZIP file.
 2. In WordPress, go to **Appearance → Themes → Add New → Upload Theme**.
-3. Upload the `boho1` folder (zipped) and click **Activate**.
+3. Upload the zipped `boho1` folder and click **Activate**.
 
 ## Built With
 
